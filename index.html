@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Stuart</title>
+  <style>
+    :root {
+      --banana: #ffd84d;
+      --banana-light: #fff5b8;
+      --denim: #174b7d;
+      --denim-dark: #103654;
+      --white: #fffdf7;
+      --ink: #18304a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--white);
+    }
+
+    header,
+    main,
+    footer {
+      width: min(100% - 32px, 900px);
+      margin-inline: auto;
+    }
+
+    header {
+      min-height: 280px;
+      display: grid;
+      align-content: center;
+      margin-top: 16px;
+      margin-bottom: 24px;
+      padding: 48px 32px;
+      border: 4px solid var(--denim);
+      border-radius: 28px;
+      background: var(--banana);
+      box-shadow: 10px 10px 0 var(--denim);
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+      font-size: clamp(2.5rem, 10vw, 4.75rem);
+      line-height: 1;
+      color: var(--denim-dark);
+    }
+
+    header p {
+      max-width: 620px;
+      margin-bottom: 0;
+      font-size: clamp(1.15rem, 4vw, 1.5rem);
+      font-weight: 700;
+      color: var(--denim-dark);
+    }
+
+    section {
+      padding: 32px;
+      margin-bottom: 24px;
+      border: 3px solid var(--denim);
+      border-radius: 20px;
+    }
+
+    section:nth-child(odd) {
+      background: var(--banana-light);
+    }
+
+    section:nth-child(even) {
+      background: #edf6ff;
+    }
+
+    h2 {
+      margin-bottom: 16px;
+      font-size: clamp(1.65rem, 6vw, 2.25rem);
+      line-height: 1.2;
+      color: var(--denim);
+    }
+
+    h3 {
+      margin-bottom: 8px;
+      color: var(--denim);
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skills li {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 2px solid var(--banana);
+      font-weight: 700;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .project {
+      padding: 20px;
+      border-radius: 16px;
+      background: var(--white);
+      border: 2px solid var(--denim);
+    }
+
+    .project p {
+      margin-bottom: 0;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contact-links a {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 2px solid var(--denim);
+      border-radius: 999px;
+      background: var(--banana);
+      color: var(--denim-dark);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .contact-links a:hover,
+    .contact-links a:focus-visible {
+      background: var(--denim);
+      color: var(--white);
+    }
+
+    footer {
+      padding: 8px 0 32px;
+      text-align: center;
+      color: var(--denim);
+      font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+      header,
+      main,
+      footer {
+        width: min(100% - 24px, 900px);
+      }
+
+      header {
+        min-height: 240px;
+        padding: 36px 24px;
+        box-shadow: 6px 6px 0 var(--denim);
+      }
+
+      section {
+        padding: 24px 20px;
+      }
+
+      .skills,
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kevin Stuart</h1>
+    <p>Banana-powered helper and aspiring web developer</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm a small, cheerful helper with big goggles and an even bigger love of bananas. I enjoy working with my team, building gadgets, and trying new things, even when they go a little wrong. Now I'm learning to code so I can build my own corner of the internet.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills and interests</h2>
+      <ul class="skills">
+        <li>Teamwork</li>
+        <li>Gadget building</li>
+        <li>Banana taste-testing</li>
+        <li>Singing loudly</li>
+        <li>Learning HTML and CSS</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Banana Tracker</h3>
+          <p>A page that counts how many bananas my team eats each week.</p>
+        </article>
+        <article class="project">
+          <h3>Goggle Polisher 3000</h3>
+          <p>A gadget that keeps my goggles spotless (most of the time).</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="mailto:kevin.stuart@example.com">Email Kevin</a>
+        <a href="#">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Kevin Stuart
+  </footer>
+</body>
+</html>
